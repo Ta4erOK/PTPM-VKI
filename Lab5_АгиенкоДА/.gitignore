@@ -1,0 +1,27 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Файлы тестов и покрытия
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.benchmarks/
+
+# Локальные базы SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Мусор IDE и ОС
+.idea/
+.vscode/
+Thumbs.db
+~$*
