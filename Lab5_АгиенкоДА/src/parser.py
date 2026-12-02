@@ -46,7 +46,6 @@ _POST_ID_PATTERNS = (
 _POST_ID_ATTRIBUTES = ("data-post", "data-post-id", "data-comment-id")
 
 # Классы блока с текстом сообщения — от самого точного к общему.
-# postcolor — старые движки IPB, post_body — 4PDA, остальные — прочие форумы.
 _TEXT_CLASSES = (
     "postcolor",
     "post_body",
